@@ -1,0 +1,156 @@
+.ucak-bolmeleri {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.ucak-bolmeleri h2 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.ucak-gorsel {
+  background: #f8f9fa;
+  padding: 40px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ucak-anahat {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #495057;
+}
+
+.ucak-baslik {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.bolmeler-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.bolme-blok {
+  position: absolute;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.bolme-nokta {
+  width: 30px;
+  height: 30px;
+  background-color: #ffc107;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s;
+}
+
+.bolme-blok:hover .bolme-nokta {
+  transform: scale(1.3);
+  background-color: #ff9800;
+}
+
+.bolme-tooltip {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+  z-index: 20;
+}
+
+.bolme-blok:hover .bolme-tooltip {
+  opacity: 1;
+}
+
+.bolmeler-detay h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.bolme-kartlari {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.bolme-kart {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bolme-kart:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.bolme-kart h4 {
+  color: #007bff;
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.bolme-bilgi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bilgi-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.bilgi-label {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.bilgi-deger {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .bolme-kartlari {
+    grid-template-columns: 1fr;
+  }
+  
+  .ucak-anahat {
+    height: 300px;
+  }
+}
+

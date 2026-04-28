@@ -1,0 +1,179 @@
+.sonuc-gorsellestirme {
+  margin-top: 30px;
+}
+
+.sonuc-gorsellestirme h3 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.bolme-sonuclari {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 25px;
+}
+
+.sonuc-kart {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-top: 4px solid #007bff;
+}
+
+.sonuc-kart:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sonuc-kart-baslik {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.sonuc-kart-baslik h4 {
+  color: #007bff;
+  margin: 0;
+  font-size: 18px;
+}
+
+.kapasite-badge {
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sonuc-istatistikler {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.istatistik-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.istatistik-label {
+  color: #6c757d;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.istatistik-deger {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 4px;
+}
+
+.kargo-listesi-detay {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e9ecef;
+}
+
+.kargo-listesi-detay h5 {
+  color: #495057;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.kargo-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.kargo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.kargo-index {
+  color: #6c757d;
+  font-weight: 600;
+  min-width: 20px;
+}
+
+.kargo-id {
+  color: #495057;
+  font-family: monospace;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kargo-bilgi {
+  color: #6c757d;
+  font-size: 11px;
+}
+
+.tehlikeli-etiket {
+  background-color: #ffc107;
+  color: #856404;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bos-bolme {
+  text-align: center;
+  padding: 20px;
+  color: #6c757d;
+  font-style: italic;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.bos-bolme p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .bolme-sonuclari {
+    grid-template-columns: 1fr;
+  }
+  
+  .sonuc-kart-baslik {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+

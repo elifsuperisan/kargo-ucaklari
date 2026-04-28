@@ -1,0 +1,143 @@
+.yerlestirme-simulasyonu {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.yerlestirme-simulasyonu h2 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.simulasyon-bilgi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.bilgi-kart {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bilgi-deger {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.bilgi-etiket {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.hesapla-buton-container {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.btn-hesapla {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-hesapla:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-hesapla:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rapor-container {
+  margin-top: 40px;
+}
+
+.rapor-ozet {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.rapor-ozet h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.ozet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.ozet-item {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid;
+}
+
+.ozet-item.basarili {
+  border-left-color: #28a745;
+}
+
+.ozet-item.basarisiz {
+  border-left-color: #dc3545;
+}
+
+.ozet-item.kayma {
+  border-left-color: #ffc107;
+}
+
+.ozet-label {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.ozet-deger {
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.bilgilendirme {
+  text-align: center;
+  padding: 40px;
+  color: #6c757d;
+  font-style: italic;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .simulasyon-bilgi {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .ozet-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
